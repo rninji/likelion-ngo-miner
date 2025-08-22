@@ -86,7 +86,12 @@ crashlytics-build.properties
 # Resources
 /[Aa]ssets/Resources/*
 /[Aa]ssets/Downloaded/*
+/[Aa]ssets/Downloaded.*
 
 # TextMesh Pro
 /[Aa]ssets/TextMesh\ Pro/*
 /[Aa]ssets/TextMesh\ Pro.*
+
+# StarterAssets
+/[Aa]ssets/StarterAssets/*
+/[Aa]ssets/StarterAssets.*
